@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 0%; /* Black background */
+  --foreground: 45 100% 70%; /* Gold text */
+  --muted: 0 0% 15%;
+  --muted-foreground: 45 100% 60%;
+  --popover: 0 0% 5%;
+  --popover-foreground: 45 100% 70%;
+  --card: 0 0% 8%; /* Dark cards */
+  --card-foreground: 45 100% 70%;
+  --border: 0 0% 20%;
+  --input: 0 0% 15%;
+  --primary: 45 100% 50%; /* Gold primary */
+  --primary-foreground: 0 0% 0%;
+  --secondary: 0 0% 15%;
+  --secondary-foreground: 45 100% 70%;
+  --accent: 0 0% 15%;
+  --accent-foreground: 45 100% 70%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 45 100% 70%;
+  --ring: 45 100% 50%;
+  --radius: 0.5rem;
+  
+  /* Gold theme colors */
+  --cannabis-50: 45 100% 95%;
+  --cannabis-100: 45 100% 85%;
+  --cannabis-200: 45 100% 75%;
+  --cannabis-300: 45 100% 65%;
+  --cannabis-400: 45 100% 55%;
+  --cannabis-500: 45 100% 50%; /* Main gold */
+  --cannabis-600: 45 100% 45%;
+  --cannabis-700: 45 100% 40%;
+  --cannabis-800: 45 100% 35%;
+  --cannabis-900: 45 100% 30%;
+}
+
+.dark {
+  --background: 0 0% 0%; /* Black background */
+  --foreground: 45 100% 70%; /* Gold text */
+  --muted: 0 0% 15%;
+  --muted-foreground: 45 100% 60%;
+  --popover: 0 0% 5%;
+  --popover-foreground: 45 100% 70%;
+  --card: 0 0% 8%; /* Dark cards */
+  --card-foreground: 45 100% 70%;
+  --border: 0 0% 20%;
+  --input: 0 0% 15%;
+  --primary: 142 76% 36%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 240 3.7% 15.9%;
+  --secondary-foreground: 0 0% 98%;
+  --accent: 240 3.7% 15.9%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --ring: 240 4.9% 83.9%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom classes for cannabis theme */
+.bg-cannabis-50 { background-color: hsl(var(--cannabis-50)); }
+.bg-cannabis-100 { background-color: hsl(var(--cannabis-100)); }
+.bg-cannabis-200 { background-color: hsl(var(--cannabis-200)); }
+.bg-cannabis-300 { background-color: hsl(var(--cannabis-300)); }
+.bg-cannabis-400 { background-color: hsl(var(--cannabis-400)); }
+.bg-cannabis-500 { background-color: hsl(var(--cannabis-500)); }
+.bg-cannabis-600 { background-color: hsl(var(--cannabis-600)); }
+.bg-cannabis-700 { background-color: hsl(var(--cannabis-700)); }
+.bg-cannabis-800 { background-color: hsl(var(--cannabis-800)); }
+.bg-cannabis-900 { background-color: hsl(var(--cannabis-900)); }
+
+.text-cannabis-50 { color: hsl(var(--cannabis-50)); }
+.text-cannabis-100 { color: hsl(var(--cannabis-100)); }
+.text-cannabis-200 { color: hsl(var(--cannabis-200)); }
+.text-cannabis-300 { color: hsl(var(--cannabis-300)); }
+.text-cannabis-400 { color: hsl(var(--cannabis-400)); }
+.text-cannabis-500 { color: hsl(var(--cannabis-500)); }
+.text-cannabis-600 { color: hsl(var(--cannabis-600)); }
+.text-cannabis-700 { color: hsl(var(--cannabis-700)); }
+.text-cannabis-800 { color: hsl(var(--cannabis-800)); }
+.text-cannabis-900 { color: hsl(var(--cannabis-900)); }
+
+.border-cannabis-200 { border-color: hsl(var(--cannabis-200)); }
+.border-cannabis-300 { border-color: hsl(var(--cannabis-300)); }
+.border-cannabis-500 { border-color: hsl(var(--cannabis-500)); }
+
+.hover\:bg-cannabis-600:hover { background-color: hsl(var(--cannabis-600)); }
+.hover\:text-cannabis-600:hover { color: hsl(var(--cannabis-600)); }
+.hover\:border-cannabis-300:hover { border-color: hsl(var(--cannabis-300)); }
